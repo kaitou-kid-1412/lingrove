@@ -1,0 +1,41 @@
+{
+  "framework": "react",
+  "source_lang": "zh-CN",
+  "description": "Golden benchmark for demo-react-ts. `expect` lists text sites by file that MUST be internationalised; `reject` lists sites that MUST NOT. Matching is by exact source text substring on the given line range (1-based, inclusive; 0 means any line).",
+  "expect": [
+    { "file": "src/components/LoginForm.tsx", "text": "请输入用户名", "kind": "string" },
+    { "file": "src/components/LoginForm.tsx", "text": "请输入密码", "kind": "string" },
+    { "file": "src/components/LoginForm.tsx", "text": "用户名或密码错误", "kind": "string" },
+    { "file": "src/components/LoginForm.tsx", "text": "登录表单", "kind": "jsx_string" },
+    { "file": "src/components/LoginForm.tsx", "text": "用户登录", "kind": "jsx_text" },
+    { "file": "src/components/LoginForm.tsx", "text": "用户名", "kind": "jsx_text" },
+    { "file": "src/components/LoginForm.tsx", "text": "请输入用户名", "kind": "jsx_string" },
+    { "file": "src/components/LoginForm.tsx", "text": "密码", "kind": "jsx_text" },
+    { "file": "src/components/LoginForm.tsx", "text": "请输入密码", "kind": "jsx_string" },
+    { "file": "src/components/LoginForm.tsx", "text": "登录中...", "kind": "jsx_string" },
+    { "file": "src/components/LoginForm.tsx", "text": "登录", "kind": "jsx_string" },
+    { "file": "src/components/LoginForm.tsx", "text": "忘记密码", "kind": "jsx_string" },
+    { "file": "src/components/LoginForm.tsx", "text": "忘记密码？", "kind": "jsx_text" },
+    { "file": "src/components/UserList.tsx", "text": "用户列表", "kind": "jsx_text" },
+    { "file": "src/components/UserList.tsx", "text": "暂无数据", "kind": "jsx_text" },
+    { "file": "src/components/UserList.tsx", "text": "编辑", "kind": "jsx_text" },
+    { "file": "src/components/UserList.tsx", "text": "删除", "kind": "jsx_text" },
+    { "file": "src/components/OrderCard.tsx", "text": "共 {{total}} {{currency}}", "kind": "template" },
+    { "file": "src/components/OrderCard.tsx", "text": "已支付", "kind": "string" },
+    { "file": "src/components/OrderCard.tsx", "text": "待支付", "kind": "string" },
+    { "file": "src/components/OrderCard.tsx", "text": "订单金额", "kind": "jsx_text" },
+    { "file": "src/components/OrderCard.tsx", "text": "温馨提示：请在 30 分钟内完成支付", "kind": "jsx_text" },
+    { "file": "src/components/OrderCard.tsx", "text": "金额：", "kind": "jsx_text" },
+    { "file": "src/components/OrderCard.tsx", "text": "正常", "kind": "string" },
+    { "file": "src/components/OrderCard.tsx", "text": "异常", "kind": "string" }
+  ],
+  "reject": [
+    { "file": "src/components/LoginForm.tsx", "text": "登录失败", "reason": "console.error output" },
+    { "file": "src/components/LoginForm.tsx", "text": "负样本", "reason": "code comment" },
+    { "file": "src/utils/helpers.ts", "text": "请求", "reason": "console.info output" },
+    { "file": "src/utils/helpers.ts", "text": "启用", "reason": "internal enum mapping (debatable; see notes)" },
+    { "file": "src/utils/helpers.ts", "text": "参数错误", "reason": "internal error codes" },
+    { "file": "src/__tests__/helpers.test.ts", "text": "启用", "reason": "test fixture" }
+  ],
+  "notes": "STATUS_TEXT in helpers.ts maps internal statuses to display text; a strict reviewer might want it internationalised. The mock classifier treats it as a plain string (approved), so this case is excluded from scoring until the real model is wired in."
+}

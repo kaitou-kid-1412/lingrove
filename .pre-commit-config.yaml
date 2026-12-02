@@ -1,0 +1,9 @@
+# Prevents accidental commits of credentials (DeepSeek API key, DB password, tokens).
+repos:
+  - repo: local
+    hooks:
+      - id: check-secrets
+        name: check for committed secrets
+        entry: bash -c 'cd backend && uv run python scripts/check_secrets.py $(git diff --cached --name-only --diff-filter=ACM)'
+        language: system
+        pass_filenames: false

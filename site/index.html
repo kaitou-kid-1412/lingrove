@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#070b17" />
+  <meta name="description" content="Lingrove is an agentic internationalization pipeline for React, Vue 3 and Spring Boot: deterministic AST rewriting, LLM semantics, human approval and measurable evals." />
+  <meta property="og:title" content="Lingrove — Agentic i18n for legacy codebases" />
+  <meta property="og:description" content="LLM judgment. Deterministic AST edits. A human approval gate. Open source under MIT." />
+  <meta property="og:image" content="https://kaitou-kid-1412.github.io/lingrove/assets/social-preview.png" />
+  <meta property="og:url" content="https://kaitou-kid-1412.github.io/lingrove/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://kaitou-kid-1412.github.io/lingrove/assets/social-preview.png" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b5cf6'/%3E%3Cstop offset='1' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='white' stroke-width='3'/%3E%3Cpath d='M14 32h36M32 14c5.5 5 8 11 8 18s-2.5 13-8 18c-5.5-5-8-11-8-18s2.5-13 8-18z' fill='none' stroke='white' stroke-width='2.4' opacity='.8'/%3E%3C/svg%3E" />
+  <title>Lingrove — Agentic i18n for legacy codebases</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Lingrove home">
+      <span class="brand-mark">
+        <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="14.5" stroke="white" stroke-width="2.6" opacity=".9"/><path d="M9.8 24h28.4M24 9.5c4.2 4.1 6.3 9 6.3 14.5S28.2 34.4 24 38.5c-4.2-4.1-6.3-9-6.3-14.5S19.8 13.6 24 9.5Z" stroke="white" stroke-width="2.2" opacity=".75"/></svg>
+      </span>
+      <span class="brand-name">Ling<span>rove</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#why">Why Lingrove</a>
+      <a href="#how">How it works</a>
+      <a href="#quality">Evaluation</a>
+      <a href="#start">Quick start</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="icon-link" href="https://github.com/kaitou-kid-1412/lingrove" aria-label="GitHub repository">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .7a11.3 11.3 0 0 0-3.6 22c.6.1.8-.2.8-.5v-2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.2 1.9 1.2 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.8 5.4-5.5 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.8.5A11.3 11.3 0 0 0 12 .7Z"/></svg>
+      </a>
+      <a class="nav-cta" href="https://github.com/kaitou-kid-1412/lingrove">View on GitHub <span>↗</span></a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="dot"></span> OPEN SOURCE · MIT · AGENTIC I18N</div>
+        <h1>Agentic i18n for codebases <span class="gradient">that never planned for it.</span></h1>
+        <p class="lead">Lingrove turns legacy <b>React</b>, <b>Vue 3</b> and <b>Spring Boot</b> code into i18n-ready projects. The LLM decides what is user-facing. A deterministic AST engine edits the code. A human approves before anything ships.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="https://github.com/kaitou-kid-1412/lingrove">Explore the repository <span>↗</span></a>
+          <a class="btn ghost" href="#how">How it works <span>↓</span></a>
+        </div>
+        <div class="hero-stats">
+          <div><b>3</b><span>frameworks</span></div>
+          <div><b>97</b><span>tests passing</span></div>
+          <div><b>1.00</b><span>F1 · real model</span></div>
+          <div><b>$0.01</b><span>per benchmark</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="review-card">
+          <div class="visual-bar"><span class="dots"><i></i><i></i><i></i></span><span class="visual-file">lingrove / tasks / approval</span><span class="live"><i></i> human-in-the-loop</span></div>
+          <div class="review-body">
+            <div class="review-head"><span class="review-badge">WAITING FOR APPROVAL</span><span class="review-meta">6 files · 20 translations</span></div>
+            <div class="review-file"><span>src/components/LoginForm.tsx</span><span class="file-stat"><i>+3</i><em>-1</em></span></div>
+            <div class="diff">
+              <div class="dline ctx"><i>12</i><span class="code-line cm">// user-facing copy, extracted</span></div>
+              <div class="dline del"><i>13</i><span class="code-line">- setError(<span class="str">"请输入用户名"</span>);</span></div>
+              <div class="dline add"><i>13</i><span class="code-line">+ setError(<span class="fn">t</span>(<span class="str">"auth.username.required"</span>));</span></div>
+              <div class="dline ctx"><i>14</i><span class="code-line"></span></div>
+              <div class="dline del"><i>15</i><span class="code-line">- &lt;Button&gt;保存&lt;/Button&gt;</span></div>
+              <div class="dline add"><i>15</i><span class="code-line">+ &lt;Button&gt;{<span class="fn">t</span>(<span class="str">"common.save"</span>)}&lt;/Button&gt;</span></div>
+            </div>
+            <div class="review-foot"><span class="review-ok"><i>✓</i> validation passed</span><span class="approve-btn">Approve &amp; push <span>→</span></span></div>
+          </div>
+        </div>
+        <div class="float-card">
+          <span class="float-icon">✓</span>
+          <div><b>Deterministic diff</b><span>No model-written source</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="logos" aria-label="Supported stacks">
+      <span class="logos-label">BUILT FOR THE STACKS YOU ALREADY HAVE</span>
+      <div class="logo-row">
+        <span class="logo-pill"><i class="react-dot"></i> React</span>
+        <span class="logo-pill"><i class="vue-dot"></i> Vue 3</span>
+        <span class="logo-pill"><i class="spring-dot"></i> Spring Boot</span>
+        <span class="logo-pill muted">JSX · SFC · Bean Validation</span>
+      </div>
+    </section>
+
+    <section class="section" id="why">
+      <div class="section-head">
+        <div class="kicker">WHY LINGROVE</div>
+        <h2>Speed without gambling<br /><span class="muted-strong">on generated code.</span></h2>
+        <p>Most AI i18n tools ask a model to edit your source files. That demos well and fails in production. Lingrove splits the job into two disciplines.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <span class="feature-icon violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8L4 10.7l5.8 1.9L12 18.4l2.2-5.8 5.8-1.9-5.8-1.9L12 3Z"/></svg></span>
+          <h3>Judgment stays with the model</h3>
+          <p>Classification and translation use an LLM under a strict JSON schema. Placeholders invented by the model are sanitised against scanner ground truth.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 4l-4 16"/></svg></span>
+          <h3>Code edits stay deterministic</h3>
+          <p>Hook injection, JSX/attribute rewriting, locale files and Spring messages are pure Python. No hallucinated syntax, no unreviewable patches.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.7 7.5 9 4.3-1.3 7.5-4.5 7.5-9V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <h3>Humans keep the final call</h3>
+          <p>Every run pauses at a review gate with a GitLab-style diff, editable translations and ignore toggles. Nothing reaches your remote until approved.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
+          <h3>Quality is measured</h3>
+          <p>Precision, recall, F1, build pass rate, placeholder fidelity, glossary hit rate and pass@k are built in, with a rule-only baseline.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="showcase">
+      <div class="section-head center">
+        <div class="kicker">THE APPROVAL GATE</div>
+        <h2>Every change is reviewable<br /><span class="muted-strong">before it ships.</span></h2>
+      </div>
+      <div class="screenshot-frame">
+        <div class="screenshot-bar"><span class="dots"><i></i><i></i><i></i></span><span>lingrove / tasks / approval</span><span class="bar-tag">real DeepSeek run</span></div>
+        <img src="assets/demo-review.png" alt="Lingrove approval workbench with a GitLab-style diff and editable translations" />
+      </div>
+      <div class="showcase-points">
+        <span>GitLab-style file tree + unified diff</span>
+        <span>Editable translations, per-key ignore</span>
+        <span>No remote writes before approval</span>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="section-head">
+        <div class="kicker">HOW IT WORKS</div>
+        <h2>One pipeline.<br /><span class="muted-strong">Two disciplines.</span></h2>
+        <p>Semantic decisions and source edits are intentionally separated. The pipeline is resumable, observable and guarded at every step.</p>
+      </div>
+      <div class="pipeline">
+        <div class="step"><span class="step-no">01</span><div><h3>Scan</h3><p>Tree-sitter grammars find JSX text, attributes, Vue templates and Spring message sites.</p></div><span class="lane cyan">AST</span></div>
+        <div class="step"><span class="step-no">02</span><div><h3>Classify</h3><p>The model answers one question per candidate: is this user-facing copy?</p></div><span class="lane violet">LLM</span></div>
+        <div class="step"><span class="step-no">03</span><div><h3>Rewrite</h3><p>Hooks and t()/$t()/getMessage() calls are injected by deterministic code.</p></div><span class="lane cyan">AST</span></div>
+        <div class="step"><span class="step-no">04</span><div><h3>Translate</h3><p>Glossary-aware translation preserves every placeholder and writes locale bundles.</p></div><span class="lane violet">LLM</span></div>
+        <div class="step"><span class="step-no">05</span><div><h3>Validate</h3><p>Every file is reparsed; keys, placeholders and residual source text are checked.</p></div><span class="lane cyan">AST</span></div>
+        <div class="step"><span class="step-no">06</span><div><h3>Approve</h3><p>A human reviews the diff and translations, then commits or opens a merge request.</p></div><span class="lane amber">Human</span></div>
+      </div>
+    </section>
+
+    <section class="quality" id="quality">
+      <div class="quality-copy">
+        <div class="kicker">MEASURED, NOT CLAIMED</div>
+        <h2>Real model.<br /><span class="gradient">Real numbers.</span></h2>
+        <p>A reproducible benchmark across React, Vue and Spring Boot fixtures, with a rule-only baseline. The numbers below are from a real DeepSeek run, not a mock.</p>
+        <a class="text-link" href="https://github.com/kaitou-kid-1412/lingrove/blob/main/docs/real-model-baseline.md">Read the full baseline <span>↗</span></a>
+      </div>
+      <div class="metrics">
+        <div class="metric big"><b>100%</b><span>Precision · Recall</span></div>
+        <div class="metric"><b>1.00</b><span>F1 score</span></div>
+        <div class="metric"><b>100%</b><span>Build pass rate</span></div>
+        <div class="metric"><b>0%</b><span>False-positive rate</span></div>
+        <div class="metric"><b>97</b><span>Automated tests</span></div>
+        <div class="metric"><b>$0.0105</b><span>Per evaluation run</span></div>
+      </div>
+    </section>
+
+    <section class="section start" id="start">
+      <div class="start-grid">
+        <div class="start-copy">
+          <div class="kicker">QUICK START</div>
+          <h2>Run the full pipeline<br /><span class="muted-strong">on your machine.</span></h2>
+          <p>SQLite and the offline mock LLM make the first run zero-config. Add a DeepSeek/Qwen/OpenAI-compatible key when you are ready for real translations.</p>
+          <div class="start-links">
+            <a class="text-link" href="https://github.com/kaitou-kid-1412/lingrove#quick-start">Quick start guide <span>↗</span></a>
+            <a class="text-link" href="https://github.com/kaitou-kid-1412/lingrove/blob/main/PROJECT_ARCHITECTURE.md">Architecture deep dive <span>↗</span></a>
+          </div>
+        </div>
+        <div class="terminal">
+          <div class="terminal-bar"><span class="dots"><i></i><i></i><i></i></span><span>zsh — lingrove</span></div>
+          <pre><code><span class="c"># clone</span>
+<span class="p">$</span> git clone git@github.com:kaitou-kid-1412/lingrove.git
+<span class="p">$</span> cd lingrove/backend
+
+<span class="c"># first run: SQLite + mock LLM</span>
+<span class="p">$</span> cp .env.example .env
+<span class="p">$</span> uv sync
+<span class="p">$</span> uv run uvicorn app.main:app --reload --port 8000
+
+<span class="c"># console (second terminal)</span>
+<span class="p">$</span> cd ../frontend && pnpm install && pnpm dev</code></pre>
+        </div>
+      </div>
+      <p class="disclaimer">This site is a static product overview. The full platform runs locally / self-hosted — GitHub Pages cannot host the FastAPI + MySQL backend.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <a class="brand" href="#top"><span class="brand-mark small"><svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="14.5" stroke="white" stroke-width="2.6" opacity=".9"/><path d="M9.8 24h28.4M24 9.5c4.2 4.1 6.3 9 6.3 14.5S28.2 34.4 24 38.5c-4.2-4.1-6.3-9-6.3-14.5S19.8 13.6 24 9.5Z" stroke="white" stroke-width="2.2" opacity=".75"/></svg></span><span class="brand-name">Ling<span>rove</span></span></a>
+      <p>Agentic internationalization with a human approval gate.</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/kaitou-kid-1412/lingrove">GitHub</a>
+      <a href="https://github.com/kaitou-kid-1412/lingrove/blob/main/README.md">README</a>
+      <a href="https://github.com/kaitou-kid-1412/lingrove/blob/main/LICENSE">MIT License</a>
+      <a href="https://github.com/kaitou-kid-1412/lingrove/blob/main/SECURITY.md">Security</a>
+    </div>
+    <p class="copyright">© 2026 Lingrove · built with FastAPI, tree-sitter, React and Ant Design</p>
+  </footer>
+</body>
+</html>

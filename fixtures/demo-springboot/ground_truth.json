@@ -1,0 +1,40 @@
+{
+  "framework": "springboot",
+  "source_lang": "zh-CN",
+  "description": "Golden benchmark for demo-springboot (Spring Boot 3 + Jakarta Validation + MessageSource). `expect` lists text sites by file that MUST be internationalised; `reject` lists sites that MUST NOT. Matching is by exact source text substring on the given file.",
+  "expect": [
+    { "file": "src/main/java/com/example/demo/controller/UserController.java", "text": "用户不存在", "kind": "java_string" },
+    { "file": "src/main/java/com/example/demo/controller/UserController.java", "text": "用户名已存在", "kind": "java_string" },
+    { "file": "src/main/java/com/example/demo/controller/UserController.java", "text": "删除失败：用户不存在", "kind": "java_string" },
+    { "file": "src/main/java/com/example/demo/controller/UserController.java", "text": "共 %d 名用户", "kind": "java_format_string" },
+    { "file": "src/main/java/com/example/demo/controller/GlobalExceptionHandler.java", "text": "参数校验失败：", "kind": "java_string" },
+    { "file": "src/main/java/com/example/demo/controller/GlobalExceptionHandler.java", "text": "参数不合法", "kind": "java_string" },
+    { "file": "src/main/java/com/example/demo/controller/GlobalExceptionHandler.java", "text": "请求体格式错误", "kind": "java_string" },
+    { "file": "src/main/java/com/example/demo/controller/GlobalExceptionHandler.java", "text": "系统繁忙，请稍后重试", "kind": "java_string" },
+    { "file": "src/main/java/com/example/demo/service/UserService.java", "text": "欢迎使用用户中心", "kind": "java_string" },
+    { "file": "src/main/java/com/example/demo/service/UserService.java", "text": "正常", "kind": "java_string" },
+    { "file": "src/main/java/com/example/demo/service/UserService.java", "text": "已停用", "kind": "java_string" },
+    { "file": "src/main/java/com/example/demo/service/UserService.java", "text": "未知状态", "kind": "java_string" },
+    { "file": "src/main/java/com/example/demo/service/UserService.java", "text": "你好，%s！", "kind": "java_format_string" },
+    { "file": "src/main/java/com/example/demo/common/Result.java", "text": "成功", "kind": "java_string" },
+    { "file": "src/main/java/com/example/demo/dto/UserRequest.java", "text": "用户名不能为空", "kind": "java_validation_message" },
+    { "file": "src/main/java/com/example/demo/dto/UserRequest.java", "text": "用户名长度必须在2到20之间", "kind": "java_validation_message" },
+    { "file": "src/main/java/com/example/demo/dto/UserRequest.java", "text": "密码不能为空", "kind": "java_validation_message" },
+    { "file": "src/main/java/com/example/demo/dto/UserRequest.java", "text": "密码长度不能少于6位", "kind": "java_validation_message" },
+    { "file": "src/main/java/com/example/demo/dto/UserRequest.java", "text": "邮箱格式不正确", "kind": "java_validation_message" },
+    { "file": "src/main/java/com/example/demo/dto/UserRequest.java", "text": "手机号格式不正确", "kind": "java_validation_message" }
+  ],
+  "reject": [
+    { "file": "src/main/java/com/example/demo/controller/UserController.java", "text": "查询用户列表", "reason": "log.info output" },
+    { "file": "src/main/java/com/example/demo/controller/UserController.java", "text": "负样本：开发者日志", "reason": "code comment" },
+    { "file": "src/main/java/com/example/demo/controller/GlobalExceptionHandler.java", "text": "请求体解析失败", "reason": "log.warn output" },
+    { "file": "src/main/java/com/example/demo/controller/GlobalExceptionHandler.java", "text": "系统异常", "reason": "log.error output" },
+    { "file": "src/main/java/com/example/demo/controller/GlobalExceptionHandler.java", "text": "负样本：开发者日志", "reason": "code comment" },
+    { "file": "src/main/java/com/example/demo/service/UserService.java", "text": "冗余提示文案", "reason": "Javadoc comment" },
+    { "file": "src/main/java/com/example/demo/service/UserService.java", "text": "启用", "reason": "switch case label must stay a compile-time constant" },
+    { "file": "src/main/java/com/example/demo/service/UserService.java", "text": "禁用", "reason": "switch case label must stay a compile-time constant" },
+    { "file": "src/test/java/com/example/demo/UserServiceTest.java", "text": "正常", "reason": "test fixture" },
+    { "file": "src/test/java/com/example/demo/UserServiceTest.java", "text": "负样本：测试断言", "reason": "code comment" }
+  ],
+  "notes": "Covers Bean Validation annotations (-> message = \"{key}\" in ValidationMessages*.properties), String.format (-> getMessage(key, args) with positional {{0}} placeholders), static final initialisers, string concatenation, exceptions, and the I18nUtils helper import being detected from the repository (com.example.demo.common.I18nUtils) and injected per file. Same-package files (Result.java) must not receive a redundant import. Pre-existing messages_zh_CN.properties keys and comments must survive the merge."
+}

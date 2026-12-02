@@ -1,0 +1,250 @@
+{
+  "framework": "vue",
+  "source_lang": "zh-CN",
+  "description": "Golden benchmark for demo-vue3 (Vue 3 SFC + Element Plus + vue-i18n). `expect` lists text sites by file that MUST be internationalised; `reject` lists sites that MUST NOT. Matching is by exact source text substring on the given file.",
+  "expect": [
+    {
+      "file": "src/App.vue",
+      "text": "深色模式",
+      "kind": "vue_mustache_string"
+    },
+    {
+      "file": "src/App.vue",
+      "text": "浅色模式",
+      "kind": "vue_mustache_string"
+    },
+    {
+      "file": "src/views/UserList.vue",
+      "text": "取消",
+      "kind": "vue_mustache_string"
+    },
+    {
+      "file": "src/views/UserList.vue",
+      "text": "新建用户",
+      "kind": "vue_mustache_string"
+    },
+    {
+      "file": "src/views/UserList.vue",
+      "text": "请输入用户名",
+      "kind": "vue_attr"
+    },
+    {
+      "file": "src/views/UserList.vue",
+      "text": "姓名",
+      "kind": "vue_attr"
+    },
+    {
+      "file": "src/views/UserList.vue",
+      "text": "邮箱",
+      "kind": "vue_attr"
+    },
+    {
+      "file": "src/views/UserList.vue",
+      "text": "状态",
+      "kind": "vue_attr"
+    },
+    {
+      "file": "src/views/UserList.vue",
+      "text": "编辑中",
+      "kind": "vue_bind_string"
+    },
+    {
+      "file": "src/views/UserList.vue",
+      "text": "操作",
+      "kind": "vue_bind_string"
+    },
+    {
+      "file": "src/views/UserList.vue",
+      "text": "编辑",
+      "kind": "vue_text"
+    },
+    {
+      "file": "src/views/UserList.vue",
+      "text": "删除",
+      "kind": "vue_text"
+    },
+    {
+      "file": "src/views/UserList.vue",
+      "text": "暂无数据",
+      "kind": "vue_attr"
+    },
+    {
+      "file": "src/views/UserList.vue",
+      "text": "共 {{ filtered.length }} 条记录",
+      "kind": "vue_text"
+    },
+    {
+      "file": "src/views/UserList.vue",
+      "text": "加载完成",
+      "kind": "vue_mustache_string"
+    },
+    {
+      "file": "src/views/UserList.vue",
+      "text": "加载中",
+      "kind": "vue_mustache_string"
+    },
+    {
+      "file": "src/views/UserList.vue",
+      "text": "用户列表",
+      "kind": "vue_script_string"
+    },
+    {
+      "file": "src/views/UserList.vue",
+      "text": "`共${count}条`",
+      "kind": "vue_script_template"
+    },
+    {
+      "file": "src/views/UserList.vue",
+      "text": "`正在编辑 ${row.name}`",
+      "kind": "vue_script_template"
+    },
+    {
+      "file": "src/views/UserList.vue",
+      "text": "`确定删除 ${row.name} 吗？`",
+      "kind": "vue_script_template"
+    },
+    {
+      "file": "src/views/UserList.vue",
+      "text": "警告",
+      "kind": "vue_script_string"
+    },
+    {
+      "file": "src/components/LoginForm.vue",
+      "text": "用户登录",
+      "kind": "vue_text"
+    },
+    {
+      "file": "src/components/LoginForm.vue",
+      "text": "用户名",
+      "kind": "vue_attr"
+    },
+    {
+      "file": "src/components/LoginForm.vue",
+      "text": "密码",
+      "kind": "vue_attr"
+    },
+    {
+      "file": "src/components/LoginForm.vue",
+      "text": "请输入用户名",
+      "kind": "vue_attr"
+    },
+    {
+      "file": "src/components/LoginForm.vue",
+      "text": "请输入密码",
+      "kind": "vue_attr"
+    },
+    {
+      "file": "src/components/LoginForm.vue",
+      "text": "登录中...",
+      "kind": "vue_mustache_string"
+    },
+    {
+      "file": "src/components/LoginForm.vue",
+      "text": "登录",
+      "kind": "vue_mustache_string"
+    },
+    {
+      "file": "src/components/LoginForm.vue",
+      "text": "忘记密码？",
+      "kind": "vue_text"
+    },
+    {
+      "file": "src/components/LoginForm.vue",
+      "text": "请输入用户名",
+      "kind": "vue_script_string"
+    },
+    {
+      "file": "src/components/LoginForm.vue",
+      "text": "请输入密码",
+      "kind": "vue_script_string"
+    },
+    {
+      "file": "src/components/LoginForm.vue",
+      "text": "用户名或密码错误",
+      "kind": "vue_script_string"
+    },
+    {
+      "file": "src/components/StatusBadge.vue",
+      "text": "正常",
+      "kind": "vue_script_string"
+    },
+    {
+      "file": "src/components/StatusBadge.vue",
+      "text": "已禁用",
+      "kind": "vue_script_string"
+    },
+    {
+      "file": "src/components/PriceTag.vue",
+      "text": "`金额：¥${amount} ${currencyName(props.currency)}`",
+      "kind": "vue_script_template"
+    },
+    {
+      "file": "src/stores/user.ts",
+      "text": "管理员",
+      "kind": "vue_module_string"
+    },
+    {
+      "file": "src/stores/user.ts",
+      "text": "访客",
+      "kind": "vue_module_string"
+    },
+    {
+      "file": "src/stores/user.ts",
+      "text": "欢迎回来，{{user_name}}",
+      "kind": "vue_module_template"
+    },
+    {
+      "file": "src/utils/notify.ts",
+      "text": "{{name}} 保存成功",
+      "kind": "vue_module_template"
+    },
+    {
+      "file": "src/utils/notify.ts",
+      "text": "已删除，可在回收站恢复",
+      "kind": "vue_module_string"
+    }
+  ],
+  "reject": [
+    {
+      "file": "src/views/UserList.vue",
+      "text": "负样本：组件注释",
+      "reason": "HTML comment"
+    },
+    {
+      "file": "src/views/UserList.vue",
+      "text": "负样本：开发者日志",
+      "reason": "code comment"
+    },
+    {
+      "file": "src/components/LoginForm.vue",
+      "text": "登录失败",
+      "reason": "console.error output"
+    },
+    {
+      "file": "src/components/LoginForm.vue",
+      "text": "负样本：错误日志",
+      "reason": "code comment"
+    },
+    {
+      "file": "src/__tests__/format.spec.ts",
+      "text": "负样本：测试断言",
+      "reason": "test fixture"
+    },
+    {
+      "file": "src/utils/notify.ts",
+      "text": "第 ${attempt} 次重试",
+      "reason": "console.info output"
+    },
+    {
+      "file": "src/__tests__/notify.spec.ts",
+      "text": "已删除，可在回收站恢复",
+      "reason": "test assertion"
+    },
+    {
+      "file": "src/stores/user.ts",
+      "text": "/users",
+      "reason": "route path"
+    }
+  ],
+  "notes": "Covers <script setup> (t + useI18n injection), Options API (this.$t), two script blocks, a file that already imports useI18n (must not be double-injected), static attributes (-> :attr=\"$t()\"), bound-attribute and mustache ternaries, text with interpolation (-> placeholders), template literals in script, and negative samples. Pre-existing flat locale keys common.app.* exercise idempotent merge. Plain .ts/.js modules are scanned too: user copy there is rewritten to `i18n.global.t(...)` with the app's i18n instance imported (detected from the module that exports `createI18n(...)`); when the app creates the instance inline without exporting it, module copy is skipped rather than producing code that cannot compile."
+}

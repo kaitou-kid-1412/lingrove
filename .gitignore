@@ -1,0 +1,38 @@
+# Secrets & local config
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Runtime data
+data/workspaces/
+data/artifacts/
+data/*.db
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Backend local runtime data (SQLite dev db, pytest temp)
+backend/data/
+# TS incremental build info
+frontend/tsconfig.tsbuildinfo
+# Logs
+*.log
+
+
+# Local env backups (contain secrets)
+.env.backup*
+
+# Private working notes (not part of the public repository)
+.workbuddy/
+docs/zcode-*.md
+
